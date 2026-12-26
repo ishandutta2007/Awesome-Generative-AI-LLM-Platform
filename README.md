@@ -31,6 +31,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
@@ -41,67 +43,26 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Generative AI and LLM platform market is estimated at **$28B–$31.3B in 2026** for core software and platforms (and **$121B–$161B+** when including broader enterprise infrastructure and application layers). The sector exhibits a **dual market structure**: it is **moderately to highly concentrated** at the foundation model and hyperscaler infrastructure layer—where the top 5 players (Microsoft, OpenAI, Google, AWS, and NVIDIA) control roughly **55%–65%** of global market share due to massive capital and GPU requirements—while remaining **highly fragmented** at the API routing, inference optimization, and developer application layers.
+
+
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Cloud Infrastructure (OCI) Generative AI](https://oracle.com)**  
-
-  Enterprise-grade managed service providing access to Cohere, Meta Llama, and custom fine-tuned LLMs on dedicated AI clusters with strict data privacy.
-
-
-
-- **[OpenAI API](https://openai.com)**  
-
-  Industry-standard cloud platform offering frontier reasoning models, multimodal generation, embeddings, fine-tuning, and real-time Assistants APIs.
-
-
-
-- **[Anthropic Claude API](https://anthropic.com)**  
-
-  Managed API platform featuring the Claude model family, long-context processing, tool use, prompt caching, and enterprise safety guardrails.
-
-
-
-- **[Google Cloud Vertex AI](https://google.com)**  
-
-  Unified enterprise AI platform offering Gemini models, an extensive Model Garden of open/partner weights, custom RLHF/SFT tuning, and MLOps pipelines.
-
-
-
-- **[AWS Bedrock](https://amazon.com)**  
-
-  Fully managed serverless service offering foundation models from Anthropic, Meta, Mistral, Cohere, and Amazon alongside built-in RAG knowledge bases and guardrails.
-
-
-
-- **[Cohere](https://cohere.com)**  
-
-  Enterprise-focused AI platform specializing in Command series LLMs, multilingual Embed models, and Rerank APIs built for secure business workflows.
-
-
-
-- **[Hugging Face Inference Endpoints](https://huggingface.co)**  
-
-  Managed cloud deployment platform for hosting hundreds of thousands of open-weight transformers, diffusion models, and custom containers on dedicated GPUs.
-
-
-
-- **[Together AI](https://together.ai)**  
-
-  High-speed cloud inference and training platform optimized for open-source foundation models using custom FlashAttention and speculative decoding kernels.
-
-
-
-- **[Fireworks AI](https://fireworks.ai)**  
-
-  Ultra-low-latency generative AI inference platform designed for production-scale open-weight LLMs, multimodal models, and rapid fine-tuning.
-
-
-
-- **[Replicate](https://replicate.com)**  
-
-  Developer-centric cloud API platform for running, fine-tuning, and scaling thousands of community-contributed open-source AI models via simple REST APIs.
+| Platform | Description | Company Size (Valuation / Revenue) | Pricing (Starting Tier) | Free Tier Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Cloud Vertex AI](https://google.com)** | Unified enterprise AI platform offering Gemini models, an extensive Model Garden of open/partner weights, custom RLHF/SFT tuning, and MLOps pipelines. | ~$3.60T market cap ($402.84B FY25 / ~$471.10B TTM revenue) | Starts at **$0.075 / 1M input tokens** and **$0.30 / 1M output tokens** (Gemini Flash-Lite) | **$300 in free credits for 90 days** for new GCP accounts (no permanent free tier for Vertex AI model inference) |
+| **[AWS Bedrock](https://amazon.com)** | Fully managed serverless service offering foundation models from Anthropic, Meta, Mistral, Cohere, and Amazon alongside built-in RAG knowledge bases and guardrails. | ~$2.97T market cap ($716.92B FY25 / ~$797.45B TTM revenue) | Starts at **$0.035 / 1M input tokens** and **$0.14 / 1M output tokens** (Amazon Nova Micro) | **Up to $200 in credits for 6 months** ($100 sign-up + $100 via guided tasks; no permanent free tier for Bedrock inference) |
+| **[Anthropic Claude API](https://anthropic.com)** | Managed API platform featuring the Claude model family, long-context processing, tool use, prompt caching, and enterprise safety guardrails. | ~$2.0T+ market cap (post-Nov 2026 Nasdaq IPO) | Starts at **$0.10 / 1M input tokens** and **$0.50 / 1M output tokens** (Claude Haiku; $5 minimum prepaid purchase) | **No self-serve free tier or trial credits**; requires a **$5 minimum purchase** (monthly API credits bundled in paid Claude Max/Team plans) |
+| **[OpenAI API](https://openai.com)** | Industry-standard cloud platform offering frontier reasoning models, multimodal generation, embeddings, fine-tuning, and real-time Assistants APIs. | ~$852B–$1.4T valuation (~$40B–$50B annualized revenue run-rate) | Starts at **$0.05–$0.10 / 1M input tokens** and **$0.40 / 1M output tokens** (Nano models) | **$5 in free trial credits for 3 months** for new accounts (no credit card required) |
+| **[Oracle Cloud Infrastructure (OCI) Generative AI](https://oracle.com)** | Enterprise-grade managed service providing access to Cohere, Meta Llama, and custom fine-tuned LLMs on dedicated AI clusters with strict data privacy. | ~$370B–$373B market cap ($67.36B FY26 revenue) | Starts at **~$0.09 / 1M tokens** on-demand (lightweight/open models) or hourly AI unit-hours for dedicated clusters | **$300 in free cloud credits for 30 days** for new OCI accounts (no permanent Always Free tier for GenAI inference) |
+| **[Fireworks AI](https://fireworks.ai)** | Ultra-low-latency generative AI inference platform designed for production-scale open-weight LLMs, multimodal models, and rapid fine-tuning. | ~$17.5B–$40B valuation ($1B+ ARR) | Starts at **$0.05–$0.10 / 1M tokens** (small serverless models); dedicated H100/H200 GPUs from **$7.00–$8.00 / GPU-hr** | **Nominal $1 sign-up trial credit** (no recurring free tier; prepaid balance required after trial) |
+| **[Cohere](https://cohere.com)** | Enterprise-focused AI platform specializing in Command series LLMs, multilingual Embed models, and Rerank APIs built for secure business workflows. | ~$20.5B–$25B valuation | Starts at **$0.07–$0.15 / 1M input tokens** and **$0.60 / 1M output tokens** (Command R7B) | **Free forever Trial API keys** for prototyping and evaluation across all models (strict rate limits; non-production use only) |
+| **[Hugging Face Inference Endpoints](https://huggingface.co)** | Managed cloud deployment platform for hosting hundreds of thousands of open-weight transformers, diffusion models, and custom containers on dedicated GPUs. | ~$11.9B–$12.9B valuation (Nvidia acquisition deal; $150M+ ARR) | Dedicated GPU instances billed hourly; **HF PRO at $9/month**; serverless provider routing at pass-through token rates | **Free forever** browser widgets and ZeroGPU Spaces quotas; **no free API credits** on free accounts (**$2/mo** compute credits included with $9/mo PRO) |
+| **[Together AI](https://together.ai)** | High-speed cloud inference and training platform optimized for open-source foundation models using custom FlashAttention and speculative decoding kernels. | ~$8.3B valuation ($1B+ revenue run-rate) | Starts at **$0.14–$0.17 / 1M input tokens** and **$0.25–$0.28 / 1M output tokens** (Flash/small models); H100 clusters from **$3.99 / GPU-hr** | **No permanent free tier**; requires a prepaid credit balance / minimum deposit (limited promotional sign-up credits only) |
+| **[Replicate](https://replicate.com)** | Developer-centric cloud API platform for running, fine-tuning, and scaling thousands of community-contributed open-source AI models via simple REST APIs. | ~$350M private valuation (acquired by Cloudflare in Dec 2025) | Starts at **$0.81 / hour** ($0.000225/sec) for Nvidia T4 GPUs up to **$5.49 / hour** for H100/H200 | **"Try for Free" curated model collection** in web playground and minimal API checks (no ongoing free tier; prepaid credits required for production) |
 
 
 
