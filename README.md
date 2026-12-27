@@ -71,7 +71,7 @@ The global Generative AI and LLM platform market is estimated at **$28B–$31.3B
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view its stargazers.
+Sorted by GitHub_Stars_Count (descending). Click any Stars_Badge to view its stargazers.
 
 - **[Ollama](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Lightweight, developer-friendly framework for packaging, pulling, and running open-weight LLMs locally or on private servers with a clean REST API.
